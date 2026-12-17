@@ -7,7 +7,8 @@ to this repository, and a GitHub Action copies the papers into a Notion database
 - **Safe for your notes:** only the synced columns below are updated. Columns you
   add yourself (Status, Priority, Summary…) and the text inside each page are never touched.
 - **Synced columns** (created automatically on the first run): Reference ID, Authors,
-  Year, Journal, DOI, Link, Labels (from Paperpile labels, if they're in the BibTeX `keywords` field), Abstract, Type.
+  Year, Journal, DOI, Link, Keywords (the papers' own keywords), Abstract, Type.
+  Paperpile labels are not included in its BibTeX export, so they can't be synced.
 - **Deleting a paper in Paperpile does not delete it in Notion.**
 - PDFs are not synced, only metadata.
 

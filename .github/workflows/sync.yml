@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - references.bib
+      - sync.py
+      - requirements.txt
   workflow_dispatch: # "Run workflow" button in the Actions tab
 
 permissions:

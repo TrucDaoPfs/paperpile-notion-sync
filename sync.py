@@ -34,7 +34,7 @@ SYNCED = {
     "Journal": "rich_text",
     "DOI": "rich_text",
     "Link": "url",
-    "Labels": "multi_select",
+    "Keywords": "rich_text",
     "Abstract": "rich_text",
     "Type": "select",
 }
@@ -80,11 +80,12 @@ def entry_to_properties(entry, title_prop):
     doi = clean(entry.get("doi", ""))
     link = clean(entry.get("url", "")) or (f"https://doi.org/{doi}" if doi else "")
     journal = entry.get("journal") or entry.get("booktitle") or entry.get("publisher") or ""
-    labels = []
+    keywords, seen = [], set()
     for raw in entry.get("keywords", "").replace(";", ",").split(","):
-        label = clean(raw)[:100]
-        if label and label not in labels:
-            labels.append(label)
+        word = clean(raw)
+        if word and word.lower() not in seen:
+            seen.add(word.lower())
+            keywords.append(word)
     return {
         title_prop: {"title": rich(entry.get("title", "")) or rich("(untitled)")},
         "Reference ID": {"rich_text": rich(entry["ID"])},
@@ -93,7 +94,7 @@ def entry_to_properties(entry, title_prop):
         "Journal": {"rich_text": rich(journal)},
         "DOI": {"rich_text": rich(doi)},
         "Link": {"url": link[:2000] or None},
-        "Labels": {"multi_select": [{"name": l} for l in labels]},
+        "Keywords": {"rich_text": rich("; ".join(keywords))},
         "Abstract": {"rich_text": rich(entry.get("abstract", ""))},
         "Type": {"select": {"name": entry.get("ENTRYTYPE", "misc")}},
     }
@@ -197,7 +198,8 @@ def main():
                 added += 1
             else:
                 want = desired_plain(props)
-                have = {name: plain(page["properties"][name]) for name in want}
+                have = {name: plain(page["properties"][name]) if name in page["properties"] else None
+                        for name in want}
                 if want == have:
                     unchanged += 1
                     continue
