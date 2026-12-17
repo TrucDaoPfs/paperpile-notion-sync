@@ -41,3 +41,9 @@ The first sync starts as soon as Paperpile pushes the file. Watch it in the
 ## Checking and re-running
 - **Actions** tab → "Sync Paperpile to Notion" → each run lists added / updated / failed papers.
 - A failed paper is retried automatically on the next run. To retry now, click **Run workflow**.
+
+## Reading suggestions (`suggestions.json`)
+Claude's suggested **Theme, Priority, Key paper and Takeaway** for each paper, based on its
+title and abstract. The "Fill in reading suggestions" workflow writes them into Notion,
+**only into empty cells**, so your own edits are never overwritten. It runs when
+`suggestions.json` changes, or on demand from the Actions tab.
