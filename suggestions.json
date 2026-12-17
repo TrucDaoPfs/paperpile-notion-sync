@@ -2,6 +2,7 @@
  "Aguirre2016-de": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Review of sleep deprivation's links to mood and neurodegeneration.",
   "Theme": [
    "Lifestyle & psychosocial"
@@ -10,6 +11,9 @@
  "Agustini2020-cw": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Cumulative chronic medical illness relates to more late-life depressive symptoms.",
   "Theme": [
    "Late-life depression",
@@ -19,6 +23,9 @@
  "Alexander2007-ce": {
   "Key paper": true,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Classic DTI primer: what FA/MD/AD/RD measure and their limits.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -28,6 +35,10 @@
  "Alexander2025-kw": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "7T fMRI: subgenual cingulate connectivity changes in MDD relate to anhedonia, anxiety and inflammation.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -36,16 +47,27 @@
  },
  "Alexopoulos2012-bj": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Late-life depression shows cognitive control and default-mode network dysconnectivity.",
   "Theme": [
    "Neuroimaging & white matter",
    "Late-life depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Ali2018-ei": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "IL-6 linked to lower cognitive function in elderly MDD.",
   "Theme": [
    "Late-life depression",
@@ -55,15 +77,27 @@
  },
  "Annam2024-lo": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Small study: cytokine and growth-factor responses to acute stress in MDD.",
   "Theme": [
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Arfanakis2013-uy": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "In non-demented elderly, systemic inflammation is tied to lower corpus callosum integrity and cognition.",
   "Theme": [
    "Late-life depression",
@@ -74,16 +108,26 @@
  },
  "Arnow2015-hf": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "iSPOT-D: classic depression subtypes don't predict antidepressant response.",
   "Theme": [
    "Depression subtypes",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Aronica2022-ll": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review: DTI white matter changes consistently track inflammatory and immune markers in mood disorders.",
   "Theme": [
    "Inflammation & depression",
@@ -93,6 +137,10 @@
  "Arts2015-ya": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Only performance-based frailty is tied to low-grade inflammation in late-life depression.",
   "Theme": [
    "Late-life depression",
@@ -102,6 +150,9 @@
  "Arts2018-iz": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Telomere length isn't a marker of physical frailty in late-life depression.",
   "Theme": [
    "Late-life depression"
@@ -110,6 +161,10 @@
  "Aruldass2021-uc": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Blood inflammatory markers associated with dysconnectivity of an interoceptive brain network in depression.",
   "Theme": [
    "Inflammation & depression",
@@ -119,6 +174,9 @@
  "Banks2020-ej": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Extracellular vesicles cross the BBB; inflammation alters their transport.",
   "Theme": [
    "Blood-brain barrier & vascular"
@@ -127,6 +185,10 @@
  "Bao2022-ul": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Chronic inflammation partly mediates phthalate exposure and depressive symptoms in the elderly.",
   "Theme": [
    "Late-life depression",
@@ -136,15 +198,24 @@
  },
  "Barlattani2025-ra": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review: glymphatic system in psychiatric disorders and emerging imaging evidence.",
   "Theme": [
    "Glymphatic system"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Basser1994-zk": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Original diffusion tensor imaging paper (historical reference).",
   "Theme": [
    "Neuroimaging & white matter",
@@ -153,24 +224,41 @@
  },
  "Beck2008-ab": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Beck's cognitive model of depression and its neurobiology.",
   "Theme": [
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Behzadi2007-gj": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "CompCor noise correction for fMRI.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Belliveau2021-uv": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "MBCT reduced symptoms in older adults without changing stress or inflammatory markers.",
   "Theme": [
    "Late-life depression",
@@ -181,6 +269,10 @@
  "Benedetti2016-xf": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Inflammatory cytokines associated with lower white matter integrity in bipolar depression.",
   "Theme": [
    "Inflammation & depression",
@@ -190,12 +282,16 @@
  "Berchicci2020-bp": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: cortical potentials when preparing steps.",
   "Theme": []
  },
  "Berg2022-rk": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Accelerated multi-parameter quantitative MRI mapping is reproducible.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -205,6 +301,9 @@
  "Bhalerao2025-nz": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Automated T1 MRI quality control for older-adult clinical datasets.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -214,6 +313,9 @@
  "Binder2025-ur": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Review of blood-brain and gut barrier signaling in psychiatric disorders.",
   "Theme": [
    "Blood-brain barrier & vascular"
@@ -222,6 +324,9 @@
  "Biswal1995-fi": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "First demonstration of resting-state functional connectivity.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -230,15 +335,25 @@
  },
  "Bontidean2025-vo": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "2 Immunology fundamentals"
+  ],
   "Takeaway": "CSF PDGFRβ (pericyte/BBB marker) inversely relates to depression severity in suicide attempters.",
   "Theme": [
    "Blood-brain barrier & vascular"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Bordignon2020-ey": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Fibrinogen predicts cerebrovascular events in older adults with depression plus cognitive impairment.",
   "Theme": [
    "Late-life depression",
@@ -249,6 +364,9 @@
  "Boudrias2012-df": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Age-related changes in motor-cortex causal interactions.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -257,6 +375,10 @@
  "Boukezzi2022-ff": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Inflammation linked to exaggerated amygdala threat response in depression.",
   "Theme": [
    "Inflammation & depression",
@@ -266,6 +388,9 @@
  "Bracht2015-gz": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review: reward-circuit white matter (cingulum, uncinate, medial forebrain bundle) in depression.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -273,15 +398,25 @@
  },
  "Breiman2001-vu": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Random forests (machine-learning reference).",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Brommelhoff2015-qv": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review of neuroimaging findings on depression in Alzheimer's disease.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -291,6 +426,9 @@
  "Cabalo2025-ze": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Open multimodal 7T precision-MRI dataset of individual brains.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -300,6 +438,11 @@
  "Carlier2019-ae": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Low-grade inflammation doesn't hinder ECT response in older depressed patients (MODECT).",
   "Theme": [
    "Late-life depression",
@@ -310,21 +453,33 @@
  "Cattaneo2020-zs": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: parietal-motor connectivity via intraoperative stimulation.",
   "Theme": []
  },
  "Cembran2025-ev": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Pericytes propagate neuroinflammation after repetitive head trauma; PDGF-BB normalizes them.",
   "Theme": [
    "Blood-brain barrier & vascular",
    "Neuroinflammation & glia"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Chang2020-as": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Plasma inflammatory markers correlate with DTI abnormalities in treated HIV.",
   "Theme": [
    "Inflammation & depression",
@@ -333,26 +488,44 @@
  },
  "Chang2024-lo": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Free-water elimination makes diffusion tractometry markedly more reliable in older brains; open-source tool.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Chen2026-mp": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "RCT: bright light therapy improves glymphatic function and lowers inflammation in subthreshold depression.",
   "Theme": [
    "Glymphatic system",
    "Inflammation & depression",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Choi2025-zu": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Multimodal deep learning predicts prognosis in CNS inflammation.",
   "Theme": [
    "Methods & statistics",
@@ -362,6 +535,10 @@
  "Chowen2021-sf": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: glial cells drive sex differences in brain aging and neurodegeneration.",
   "Theme": [
    "Sex & gender differences",
@@ -372,6 +549,10 @@
  "Chu2026-ng": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: resilience to mid/late-life depression as Alzheimer's risk; sex differences and neuroinflammation imaging.",
   "Theme": [
    "Late-life depression",
@@ -384,6 +565,10 @@
  "Chung2015-ac": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Lifetime depression predicts more amyloid-β in MCI.",
   "Theme": [
    "Dementia & cognition",
@@ -394,18 +579,23 @@
  "Clerget2012-yn": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: Broca's area in motor sequence learning (TMS).",
   "Theme": []
  },
  "Clerget2013-bw": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: left BA45 in complex sequence processing (TMS).",
   "Theme": []
  },
  "Comai2025-du": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Review of precision and personalized treatment in psychiatry.",
   "Theme": [
    "Treatment & interventions"
@@ -414,6 +604,7 @@
  "Comai2025-fn": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Duplicate of Comai2025-du (same paper): consider merging in Paperpile.",
   "Theme": [
    "Treatment & interventions"
@@ -422,6 +613,9 @@
  "Cosarderelioglu2025-ij": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Narrative review: resilience vs frailty and reserve in older adults.",
   "Theme": [
    "Stress & resilience",
@@ -430,15 +624,25 @@
  },
  "Cui2023-qc": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Systemic immune-inflammation index (SII) flags moderate/major depression.",
   "Theme": [
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Cui2024-pi": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Broad review of MDD mechanisms, prevention and treatment.",
   "Theme": [
    "Treatment & interventions"
@@ -446,24 +650,40 @@
  },
  "Cuijpers2023-gd": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Comprehensive meta-analysis of CBT for depression vs other treatments.",
   "Theme": [
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Dafsari2023-dk": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "CBTlate RCT: late-life-specific CBT not superior to supportive treatment.",
   "Theme": [
    "Treatment & interventions",
    "Late-life depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Dantzer2008-pl": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Foundational review: sickness behavior and how inflammation drives depression.",
   "Theme": [
    "Inflammation & depression",
@@ -472,15 +692,24 @@
  },
  "DeRubeis2008-xj": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Cognitive therapy vs medication: outcomes and neural mechanisms.",
   "Theme": [
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Del-Mauro2024-qu": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Test-retest stability of global brain connectivity and its correlates.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -490,6 +719,9 @@
  "Delgado-Marin2019-pu": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Book chapter: vascular alterations and angiotensin II in mental disorders.",
   "Theme": [
    "Blood-brain barrier & vascular"
@@ -498,6 +730,9 @@
  "Desikan2006-xp": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Desikan-Killiany gyral atlas used by FreeSurfer.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -506,15 +741,24 @@
  },
  "Desquilles2023-we": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "Protocol: weighted gene correlation network analysis.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Desseilles2011-yb": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "DCM: depression alters top-down visual attention.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -522,33 +766,56 @@
  },
  "Dichter2015-zt": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Systematic review: resting-state fMRI predictors of treatment response in MDD.",
   "Theme": [
    "Neuroimaging & white matter",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Dimidjian2006-zy": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "RCT: behavioral activation matches medication in severe depression.",
   "Theme": [
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Diniz2013-yw": {
-  "Key paper": true,
-  "Priority": "High",
+  "Key paper": false,
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Meta-analysis: late-life depression raises risk of all-cause, vascular and Alzheimer's dementia.",
   "Theme": [
    "Late-life depression",
    "Dementia & cognition"
-  ]
+  ],
+  "previous": {
+   "Key paper": true,
+   "Priority": "High"
+  }
  },
  "Dion-Albert2022-si": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "BBB and vascular changes underlie stress susceptibility in female mice and appear in women with MDD.",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -558,6 +825,10 @@
  "Dowlati2010-tt": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Landmark meta-analysis: TNF-α and IL-6 elevated in major depression.",
   "Theme": [
    "Inflammation & depression"
@@ -566,6 +837,10 @@
  "Drysdale2017-ns": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Resting-state connectivity defines four depression biotypes that predict TMS response.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -575,6 +850,9 @@
  "Dua2023-ef": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Depression is common in older HIV-positive adults in Tanzania and tied to worse outcomes.",
   "Theme": [
    "Late-life depression"
@@ -583,6 +861,9 @@
  "Dudek2020-vh": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "BBB molecular adaptations distinguish stress resilience from depression.",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -592,6 +873,9 @@
  "Dudek2021-lk": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Review: immune and vascular basis of resilience in depression, including sex differences.",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -602,6 +886,10 @@
  "Duivis2013-nw": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "NESDA: somatic, not cognitive, symptoms link to inflammation, largely via lifestyle.",
   "Theme": [
    "Inflammation & depression",
@@ -611,6 +899,10 @@
  "Edberg2018-lt": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "CRP falls with celecoxib add-on in bipolar depression.",
   "Theme": [
    "Inflammation & depression",
@@ -620,6 +912,11 @@
  "Endrighi2016-eo": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Post-menopausal women show larger IL-6 responses to mental stress than older men.",
   "Theme": [
    "Sex & gender differences",
@@ -630,6 +927,10 @@
  "Eskildsen2013-sg": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Cortical thinning patterns predict progression from MCI to Alzheimer's (ADNI).",
   "Theme": [
    "Neuroimaging & white matter",
@@ -639,6 +940,7 @@
  "Essau2010-fu": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Gender differences in the developmental course of depression.",
   "Theme": [
    "Sex & gender differences"
@@ -647,6 +949,10 @@
  "Eurelings2015-le": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "In older adults, CRP is linked to apathy rather than depression.",
   "Theme": [
    "Late-life depression",
@@ -656,6 +962,11 @@
  "Euteneuer2017-wp": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "CRP and NLR associated with later onset of depression.",
   "Theme": [
    "Inflammation & depression",
@@ -665,6 +976,10 @@
  "Fanelli2019-dl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Lower CXCL1/GRO chemokine in elderly MDD vs controls.",
   "Theme": [
    "Late-life depression",
@@ -674,6 +989,9 @@
  "Fatyga2020-wd": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Inflammation linked to malnutrition risk in geriatric outpatients.",
   "Theme": [
    "Late-life depression"
@@ -682,6 +1000,9 @@
  "Faugere2018-sb": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "CRP associated with poorer physical quality of life in depression.",
   "Theme": [
    "Inflammation & depression"
@@ -690,6 +1011,9 @@
  "Felez-Nobrega2023-hq": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "More device-measured physical activity, fewer late-life depressive symptoms (SHARE).",
   "Theme": [
    "Late-life depression",
@@ -699,6 +1023,9 @@
  "Felger2017-ng": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: inflammation reduces dopamine signaling, driving low motivation and psychomotor slowing.",
   "Theme": [
    "Inflammation & depression"
@@ -707,6 +1034,9 @@
  "Fischl2012-ey": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "FreeSurfer overview: the standard tool for cortical and subcortical segmentation.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -715,25 +1045,43 @@
  },
  "Flinkenflugel2025-lu": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "White matter changes after CBT relate to response and early-life adversity.",
   "Theme": [
    "Treatment & interventions",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Fortin2018-us": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "ComBat harmonizes cortical thickness across scanners and sites.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Frank2021-es": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Pooled 15 cohorts: inflammation relates to specific (somatic) depressive symptoms, not depression overall.",
   "Theme": [
    "Inflammation & depression",
@@ -743,6 +1091,10 @@
  "Franklyn2022-cb": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Inflammatory markers map onto appetite and fatigue symptom clusters, not depression overall.",
   "Theme": [
    "Inflammation & depression",
@@ -752,6 +1104,9 @@
  "Freedman2013-zh": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Editorial on DSM-5 field trials; MDD's low reliability reflects heterogeneity.",
   "Theme": [
    "Methods & statistics"
@@ -759,15 +1114,25 @@
  },
  "Friedman2001-vn": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Gradient boosting machine (statistics reference).",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Frodl2014-tf": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review: peripheral immune markers link to MRI brain abnormalities in MDD and aging.",
   "Theme": [
    "Inflammation & depression",
@@ -776,26 +1141,44 @@
  },
  "Gaffey2016-ho": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Review: HPA axis in aging and how resilience resources buffer cortisol effects.",
   "Theme": [
    "Stress & resilience",
    "Late-life depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Gallagher2017-mq": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "'Depression with inflammation' in older adults: a subtype with worse prognosis.",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression",
    "Depression subtypes"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Gao2025-ph": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "rTMS improves MRI glymphatic indices and sleep in insomnia.",
   "Theme": [
    "Glymphatic system",
@@ -805,6 +1188,10 @@
  "Garcia-Hernandez2022-it": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Diffusion MRI method to map microglia and astrocyte activation in vivo, validated histologically.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -814,6 +1201,9 @@
  "Glasser2016-os": {
   "Key paper": true,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Landmark HCP multimodal parcellation of cortex into 180 areas per hemisphere; the standard atlas.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -822,16 +1212,27 @@
  },
  "Gold2012-nk": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "DTI white matter integrity and vulnerability to Alzheimer's.",
   "Theme": [
    "Neuroimaging & white matter",
    "Dementia & cognition"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Goldsmith2023-bh": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review: inflammation-related structural and functional dysconnectivity as a pathway to psychopathology.",
   "Theme": [
    "Inflammation & depression",
@@ -841,24 +1242,38 @@
  "Goldstein2014-gk": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [],
   "Takeaway": "Fetal hormonal programming of sex differences in depression and the brain.",
   "Theme": [
    "Sex & gender differences"
   ]
  },
  "Gong2025-wf": {
-  "Key paper": true,
-  "Priority": "High",
+  "Key paper": false,
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Meta-analysis: anti-inflammatory interventions have moderate benefit for depression in older adults.",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Key paper": true,
+   "Priority": "High"
+  }
  },
  "Green2021-jq": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Serum and epigenetic inflammation markers relate to brain structure in MDD.",
   "Theme": [
    "Inflammation & depression",
@@ -868,6 +1283,9 @@
  "Griffis2021-py": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Lesion Quantification Toolkit software.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -877,6 +1295,11 @@
  "Gu2019-iy": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "In older adults, circulating inflammation links to infarcts, microbleeds and WMH progression.",
   "Theme": [
    "Late-life depression",
@@ -888,6 +1311,10 @@
  "Guo2025-nu": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Vortioxetine improves glymphatic function (DTI-ALPS), DMN connectivity and cognition in MDD.",
   "Theme": [
    "Glymphatic system",
@@ -897,6 +1324,10 @@
  "Haapakoski2015-ho": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Cumulative meta-analysis confirms higher IL-6 and CRP in MDD; TNF-α and IL-1β inconsistent.",
   "Theme": [
    "Inflammation & depression"
@@ -905,6 +1336,10 @@
  "Haghshomar2019-oq": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Peripheral inflammation (NLR) linked to white matter changes in Parkinson's disease.",
   "Theme": [
    "Inflammation & depression",
@@ -914,6 +1349,9 @@
  "Hair2019-bz": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Guidelines for when to use and how to report PLS-SEM.",
   "Theme": [
    "Methods & statistics"
@@ -922,6 +1360,9 @@
  "Hair2021-ih": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Textbook: PLS-SEM using R.",
   "Theme": [
    "Methods & statistics"
@@ -930,6 +1371,9 @@
  "Hansen2017-nt": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Educational gradients in late-life depression across Europe, largely mediated by health and finances.",
   "Theme": [
    "Late-life depression",
@@ -939,6 +1383,11 @@
  "Haroon2018-vt": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Inflammation plus high brain glutamate define a depression subtype with low ReHo and anhedonia.",
   "Theme": [
    "Inflammation & depression",
@@ -949,6 +1398,7 @@
  "Hasin2018-pi": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "US epidemiology of DSM-5 major depressive disorder and its specifiers (NESARC-III).",
   "Theme": [
    "Lifestyle & psychosocial"
@@ -957,12 +1407,16 @@
  "Hiraoka2020-mk": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: posterior parietal cortex in choosing the first step.",
   "Theme": []
  },
  "Hodes2015-kf": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Nature Neuroscience review: how the peripheral immune system acts on the brain to shape stress responses and depression.",
   "Theme": [
    "Inflammation & depression",
@@ -972,6 +1426,7 @@
  "Hodes2017-wq": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [],
   "Takeaway": "Review of epigenetic mechanisms behind sex differences in depression.",
   "Theme": [
    "Sex & gender differences"
@@ -980,6 +1435,9 @@
  "Hogstrom2013-bl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Cortical surface area, thickness and gyrification across adult life.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -987,15 +1445,25 @@
  },
  "Hollon2006-mj": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Review: CBT has enduring effects after treatment ends.",
   "Theme": [
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Holmes2018-xt": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "PET: elevated TSPO (microglial activation) in anterior cingulate in MDD, linked to suicidal thinking.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -1006,6 +1474,9 @@
  "Holmes2021-jw": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Metabolic phenotyping of incomplete recovery after COVID-19.",
   "Theme": [
    "Methods & statistics"
@@ -1014,6 +1485,9 @@
  "Horn2010-me": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Glutamate and pgACC-insula connectivity relate to severity of major depression.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -1022,6 +1496,10 @@
  "Howren2009-tj": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Landmark meta-analysis: depression associated with CRP, IL-1 and IL-6; BMI matters.",
   "Theme": [
    "Inflammation & depression"
@@ -1029,15 +1507,27 @@
  },
  "Huppert2010-kl": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "2 Immunology fundamentals"
+  ],
   "Takeaway": "Mechanism: IL-17 disrupts the blood-brain barrier via ROS (EAE model).",
   "Theme": [
    "Blood-brain barrier & vascular"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Irwin2015-ue": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "RCT: CBT for insomnia and tai chi reduce inflammatory markers in older adults.",
   "Theme": [
    "Treatment & interventions",
@@ -1048,6 +1538,10 @@
  "Irwin2023-mg": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Trial protocol (SHARE-D): insomnia, inflammation and affect as mechanisms of late-life depression.",
   "Theme": [
    "Late-life depression",
@@ -1058,12 +1552,17 @@
  "Jacobs2009-su": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: SMA and postural adjustments in gait initiation (Parkinson's).",
   "Theme": []
  },
  "Jeon2018-qh": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review of neuroinflammation and neurovascular dysfunction in MDD.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -1073,6 +1572,9 @@
  "Jeurissen2019-cb": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review of diffusion MRI tractography and its biases.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1081,16 +1583,28 @@
  },
  "Jha2017-ua": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Higher PDGF predicts better response to bupropion+SSRI, mainly via anhedonia.",
   "Theme": [
    "Treatment & interventions",
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Joko2016-kf": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Hippocampal atrophy patterns distinguish AD, aMCI and late-life depression.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1101,6 +1615,9 @@
  "Jones2010-zu": {
   "Key paper": true,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Must-read: 25 pitfalls in diffusion MRI analysis.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1110,6 +1627,9 @@
  "Jones2013-sc": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Essential do's and don'ts for interpreting DTI ('white matter integrity' fallacies).",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1119,6 +1639,10 @@
  "Jung2021-px": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Resilience-cognition link in older adults is modified by inflammatory status.",
   "Theme": [
    "Late-life depression",
@@ -1129,6 +1653,9 @@
  "Kaiser2015-aa": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Meta-analysis: frontoparietal hypoconnectivity and DMN imbalance in MDD.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -1137,12 +1664,16 @@
  "Karabanov2013-dn": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: parietal-motor networks mapped with twin-coil TMS.",
   "Theme": []
  },
  "Kasess2010-km": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Multi-subject DCM analysis.",
   "Theme": [
    "Methods & statistics",
@@ -1152,6 +1683,10 @@
  "Kaur2019-au": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: microglia and astrocyte activation in Alzheimer's.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -1161,6 +1696,7 @@
  "Kessler1993-wu": {
   "Key paper": true,
   "Priority": "Medium",
+  "QE topic": [],
   "Takeaway": "Classic NCS: women's higher depression prevalence reflects higher first-onset risk.",
   "Theme": [
    "Sex & gender differences"
@@ -1169,6 +1705,9 @@
  "Khandaker2014-zs": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Childhood IL-6 predicts depression and psychosis in young adulthood (ALSPAC).",
   "Theme": [
    "Inflammation & depression"
@@ -1177,6 +1716,10 @@
  "Khera2005-td": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "CRP levels differ by race and gender (higher in women).",
   "Theme": [
    "Sex & gender differences",
@@ -1186,6 +1729,10 @@
  "Kida2020-wa": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Approach-oriented coping linked to larger hippocampal volume in older adults.",
   "Theme": [
    "Stress & resilience",
@@ -1196,6 +1743,9 @@
  "Kiecolt-Glaser2010-by": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Classic review linking stress, diet and inflammation.",
   "Theme": [
    "Inflammation & depression",
@@ -1205,6 +1755,11 @@
  "Kilpatrick2022-zm": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Tai chi adjunct enhances default-mode connectivity changes with improvement in geriatric depression.",
   "Theme": [
    "Late-life depression",
@@ -1214,16 +1769,26 @@
  },
  "Kim2018-bp": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "In late life, depression precedes cytokine increases rather than the reverse (2-year cohort).",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Kim2022-bd": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Narrative review: stress, inflammation and depression mechanisms.",
   "Theme": [
    "Inflammation & depression"
@@ -1232,6 +1797,10 @@
  "Kiraly2017-ox": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Treatment-resistant depression shows a distinct inflammatory profile; some markers predict ketamine response.",
   "Theme": [
    "Inflammation & depression",
@@ -1241,6 +1810,9 @@
  "Kohler-Forsberg2017-eq": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "CRP relates to overall and specific depressive symptoms, with sex differences in symptom links.",
   "Theme": [
    "Inflammation & depression",
@@ -1250,6 +1822,10 @@
  "Kohler2014-gi": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Meta-analysis of RCTs: anti-inflammatory drugs (especially celecoxib) reduce depressive symptoms.",
   "Theme": [
    "Inflammation & depression",
@@ -1257,28 +1833,46 @@
   ]
  },
  "Kokkeler2022-ki": {
-  "Key paper": true,
-  "Priority": "High",
+  "Key paper": false,
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Nearly half of late-life depression shows metabolic-inflammatory dysregulation, linked to severity and worse prognosis.",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression",
    "Depression subtypes"
-  ]
+  ],
+  "previous": {
+   "Key paper": true,
+   "Priority": "High"
+  }
  },
  "Kokkeler2022-tj": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Greater immuno-metabolic dysregulation in late-life depression tracks with more frailty; trajectories over 2 years didn't differ.",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression",
    "Depression subtypes"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Kornstein2000-wf": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Chronic depression affects women more severely (earlier onset, poorer function).",
   "Theme": [
    "Sex & gender differences"
@@ -1287,6 +1881,10 @@
  "Krause-Sorio2023-cg": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Gray matter volume correlates of anxiety, apathy and resilience in geriatric depression.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1297,6 +1895,9 @@
  "Kuchenhoff2024-qh": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Sex-biased cortical and hippocampal microstructure relates to sex hormones.",
   "Theme": [
    "Sex & gender differences",
@@ -1306,6 +1907,9 @@
  "Kumar2018-fz": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Multimodal MRI 'brain fingerprinting' framework for identifying individuals.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1315,6 +1919,10 @@
  "Kumar2024-vo": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Microglia shape sex- and region-specific BBB permeability during nicotine withdrawal (mice).",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -1324,16 +1932,26 @@
  },
  "Laird2019-ft": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Resilience factors (grit, active coping) correlate with mental health in geriatric depression.",
   "Theme": [
    "Late-life depression",
    "Stress & resilience"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Lakoski2006-sd": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "MESA: women have higher CRP than men across BMI groups.",
   "Theme": [
    "Sex & gender differences",
@@ -1341,25 +1959,45 @@
   ]
  },
  "Lam2016-om": {
-  "Key paper": false,
-  "Priority": "Low",
+  "Key paper": true,
+  "Priority": "High",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "CAN-BIND protocol for antidepressant-response biomarkers.",
   "Theme": [
    "Treatment & interventions",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Key paper": false,
+   "Priority": "Low"
+  }
  },
  "Langfelder2008-pe": {
-  "Key paper": false,
-  "Priority": "Low",
+  "Key paper": true,
+  "Priority": "High",
+  "QE topic": [
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "The WGCNA R package paper.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Key paper": false,
+   "Priority": "Low"
+  }
  },
  "Langhein2022-qw": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Pilot: peripheral inflammation tracks free-water diffusion in MDD before and after ketamine.",
   "Theme": [
    "Inflammation & depression",
@@ -1370,6 +2008,10 @@
  "Leaver2018-wv": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Resilience tied to ventral amygdala networks; late-life depression to reduced amygdala-frontal connectivity.",
   "Theme": [
    "Stress & resilience",
@@ -1380,6 +2022,10 @@
  "Lee2023-ex": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "PAI-1 as a potential inflammatory marker in late-life depression.",
   "Theme": [
    "Late-life depression",
@@ -1389,6 +2035,9 @@
  "Li2026-lr": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Disrupted gray-white matter interactions across psychiatric disorders (no abstract in Paperpile).",
   "Theme": [
    "Neuroimaging & white matter"
@@ -1397,6 +2046,10 @@
  "Liang2019-qm": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Higher neutrophil-lymphocyte ratio linked to geriatric depression in women only.",
   "Theme": [
    "Late-life depression",
@@ -1407,6 +2060,9 @@
  "Liu2024-oq": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Cohort: IL-1β and TNF-α predict later severe depression and suicidality.",
   "Theme": [
    "Inflammation & depression"
@@ -1415,6 +2071,10 @@
  "Liu2025-dv": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Insomnia shows weaker gBOLD-CSF coupling (glymphatic marker), improved by tDCS.",
   "Theme": [
    "Glymphatic system",
@@ -1423,16 +2083,26 @@
  },
  "Long2020-re": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Meta-analysis: DMN/pgACC connectivity predicts depression treatment improvement.",
   "Theme": [
    "Neuroimaging & white matter",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Lorkiewicz2021-hi": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Biomarkers of post-COVID depression mirror inflammatory depression.",
   "Theme": [
    "Inflammation & depression"
@@ -1440,35 +2110,62 @@
  },
  "Lundberg2017-fh": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "SHAP values for interpreting model predictions.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Luning-Prak2022-ww": {
-  "Key paper": true,
-  "Priority": "High",
+  "Key paper": false,
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "In late-life depression screened for physical illness, inflammation wasn't elevated and celecoxib didn't help; inflammation may reflect medical comorbidity.",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Key paper": true,
+   "Priority": "High"
+  }
  },
  "Ly2023-ql": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: neuroinflammation as a modifiable pathway linking obesity, Alzheimer's disease and depression.",
   "Theme": [
    "Neuroinflammation & glia",
    "Dementia & cognition",
    "Late-life depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Lynall2020-rt": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Blood cell counts reveal distinct inflamed subgroups of depression.",
   "Theme": [
    "Inflammation & depression",
@@ -1478,6 +2175,9 @@
  "Lynch2020-zi": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Review of diagnostic heterogeneity and paths to biological depression subtypes.",
   "Theme": [
    "Depression subtypes"
@@ -1486,6 +2186,10 @@
  "Ma2021-em": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "High TNFR1 associated with declining intrinsic capacity in elderly adults.",
   "Theme": [
    "Late-life depression",
@@ -1494,33 +2198,55 @@
  },
  "Ma2022-ky": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Meta-analysis: CBT lowers peripheral IL-6 in depression.",
   "Theme": [
    "Treatment & interventions",
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Mac-Giollabhui2021-kx": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Meta-analysis: depression-inflammation links run both ways over time, especially for IL-6.",
   "Theme": [
    "Inflammation & depression"
   ]
  },
  "MacQueen2019-jh": {
-  "Key paper": false,
-  "Priority": "Low",
+  "Key paper": true,
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "CAN-BIND MRI acquisition protocols.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Key paper": false,
+   "Priority": "Low"
+  }
  },
  "Mackin2013-nl": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Reduced cortical thickness in late-life depression predicts psychotherapy response.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1531,6 +2257,9 @@
  "Madison2019-cl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: stress, diet and gut microbiota interact to shape inflammation and depression risk.",
   "Theme": [
    "Inflammation & depression",
@@ -1539,15 +2268,27 @@
  },
  "Maes2024-rm": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour",
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "Cytokine networks with neurotoxic potential relate to MDD severity and suicidality.",
   "Theme": [
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Malau2024-mo": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Review: omega-3s and neuroinflammation in depression.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -1557,6 +2298,9 @@
  "McGinnis2011-rq": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Age-related cortical thinning by cortical zone.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -1565,6 +2309,10 @@
  "Mehta2020-go": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Inflammation weakens reward-circuit connectivity, linked to anhedonia in trauma-exposed women.",
   "Theme": [
    "Inflammation & depression",
@@ -1574,6 +2322,10 @@
  "Menard2017-jg": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Landmark: social stress causes Cldn5 loss and BBB leakiness, letting IL-6 in and promoting depression.",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -1583,6 +2335,10 @@
  "Mendez-Colmenares2023-qy": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Meta-analysis of longitudinal DTI: how white matter changes with aging and what modifies it.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1592,6 +2348,9 @@
  "Miller2016-as": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Landmark review: inflammation in depression, from evolution to treatment targets.",
   "Theme": [
    "Inflammation & depression"
@@ -1600,6 +2359,10 @@
  "Miller2026-qd": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "How to design clinical trials for an inflammatory subtype of MDD.",
   "Theme": [
    "Inflammation & depression",
@@ -1609,15 +2372,26 @@
  },
  "Milovanovic2020-fw": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review of IL-17 in chronic inflammatory neurological diseases.",
   "Theme": [
    "Neuroinflammation & glia"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Min2023-nt": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Cytokines (TNF-α, IL-6) scale with MDD severity; proposed as diagnostic biomarkers.",
   "Theme": [
    "Inflammation & depression"
@@ -1626,6 +2400,10 @@
  "Moulton2025-jf": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Meta-analysis: peripheral IL-23/Th17 axis is over-activated in major depression.",
   "Theme": [
    "Inflammation & depression"
@@ -1633,16 +2411,24 @@
  },
  "Mumford2010-yj": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "Weighted network modules in fMRI time series.",
   "Theme": [
    "Methods & statistics",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Munce2007-hl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Gender differences in depression and chronic pain in a Canadian survey.",
   "Theme": [
    "Sex & gender differences",
@@ -1651,15 +2437,25 @@
  },
  "Nadeau2003-fi": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Inference for generalization error (corrected resampled t-test).",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Najjar2015-hs": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Systematic review: neuroinflammation and white matter pathology in schizophrenia.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -1669,6 +2465,9 @@
  "Nazar2022-rz": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Risk factors and gender differences for depression in Chilean older adults.",
   "Theme": [
    "Late-life depression",
@@ -1678,17 +2477,27 @@
  },
  "Niles2018-cm": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Bidirectional depression-inflammation links that differ by gender and symptom type (HRS).",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression",
    "Sex & gender differences"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "O-Donnell2011-cc": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Accessible introduction to DTI analysis.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1698,6 +2507,9 @@
  "Ogawa1990-bm": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Original BOLD contrast paper (historical fMRI reference).",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1706,16 +2518,26 @@
  },
  "Orlhac2022-wl": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Practical guide to ComBat harmonization for multicenter imaging.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Osimo2020-su": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "ALSPAC: rising CRP from adolescence to early adulthood predicts depression.",
   "Theme": [
    "Inflammation & depression"
@@ -1723,16 +2545,27 @@
  },
  "Pantazatos2020-ld": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "ACC-prefrontal resting connectivity normalizes after CBT.",
   "Theme": [
    "Treatment & interventions",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Park2018-zm": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Higher plasma adiponectin predicts incident depression in community-dwelling older Koreans.",
   "Theme": [
    "Late-life depression",
@@ -1741,16 +2574,26 @@
  },
  "Parker2025-dr": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "NODDI medial temporal white matter measures relate to AD pathology and cognition.",
   "Theme": [
    "Neuroimaging & white matter",
    "Dementia & cognition"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Pasternak2009-vt": {
   "Key paper": true,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Free-water elimination method: separates extracellular water, a proposed neuroinflammation marker.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1760,6 +2603,10 @@
  "Pasternak2012-ss": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Free-water imaging shows excess extracellular volume (possible inflammation) at schizophrenia onset.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1769,6 +2616,9 @@
  "Paton2023-bd": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Preprint of Paton 2026: exercise and enrichment protect the BBB from stress via Fgf2.",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -1777,17 +2627,25 @@
  },
  "Paton2026-ta": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Exercise and enrichment protect the BBB from stress via Fgf2; circulating FGF2 tracks depression in men and women.",
   "Theme": [
    "Blood-brain barrier & vascular",
    "Lifestyle & psychosocial",
    "Sex & gender differences"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Patten2006-sm": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Descriptive epidemiology of major depression in Canada.",
   "Theme": [
    "Lifestyle & psychosocial"
@@ -1795,15 +2653,24 @@
  },
  "Pei2017-tw": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "Tutorial: WGCNA for proteomic and metabolomic data.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Penny2012-ux": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Model comparison criteria (AIC/BIC/free energy) for DCM.",
   "Theme": [
    "Methods & statistics"
@@ -1812,6 +2679,9 @@
  "Piani2021-tk": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Pilot 3T MRI: sex-specific structural and functional brain correlates of adult-onset MDD.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1821,6 +2691,9 @@
  "Pierpaoli1996-yl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Foundational quantitative diffusion anisotropy indices.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1830,6 +2703,10 @@
  "Plank2025-xl": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Randomized crossover: diffusion MRI detects brain microstructural changes after induced inflammation.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1838,25 +2715,42 @@
   ]
  },
  "Poldrack2020-ht": {
-  "Key paper": false,
-  "Priority": "Medium",
+  "Key paper": true,
+  "Priority": "High",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Best practices for claiming predictive validity.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Key paper": false,
+   "Priority": "Medium"
+  }
  },
  "Pomponio2020-te": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Harmonized lifespan reference of brain structure.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Puonti2016-qf": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "SAMSEG fast whole-brain segmentation.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1866,6 +2760,10 @@
  "Purnichi2019-my": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "hs-CRP associated with depression (not anxiety) in elderly patients.",
   "Theme": [
    "Late-life depression",
@@ -1875,6 +2773,9 @@
  "Raichle2001-bv": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Classic paper defining the brain's default mode.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -1883,6 +2784,10 @@
  "Rainville2018-lr": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Key review of sex differences in immune function and how they may shape depression risk.",
   "Theme": [
    "Sex & gender differences",
@@ -1892,6 +2797,10 @@
  "Raison2013-lc": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Landmark RCT: infliximab helps treatment-resistant depression only with high baseline inflammation.",
   "Theme": [
    "Inflammation & depression",
@@ -1901,6 +2810,9 @@
  "Ramirez-Velez2020-ki": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Serum cytokines associated with lower muscle performance in hospitalized older adults.",
   "Theme": [
    "Late-life depression",
@@ -1910,6 +2822,9 @@
  "Ramsey2016-wi": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "NESDA: serum markers of MDD differ by sex, challenging sex-neutral inflammation models.",
   "Theme": [
    "Sex & gender differences",
@@ -1919,6 +2834,10 @@
  "Ransohoff2016-ex": {
   "Key paper": true,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Influential Science review on how neuroinflammation contributes to neurodegeneration.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -1928,6 +2847,10 @@
  "Rapaport2016-os": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "High inflammation predicts response to EPA omega-3 in MDD.",
   "Theme": [
    "Inflammation & depression",
@@ -1937,6 +2860,10 @@
  "Rhally2021-qe": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "CRP relates to white matter microstructure in COVID-19 encephalopathy.",
   "Theme": [
    "Inflammation & depression",
@@ -1946,20 +2873,31 @@
  "Richard2017-ql": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: SMA and cerebellum in gait initiation.",
   "Theme": []
  },
  "Riley2016-ll": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "External validation of prediction models with big data.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Roe2021-vy": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Cortical asymmetry declines with age, faster in Alzheimer's.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -1968,15 +2906,25 @@
  },
  "Ryazantseva2025-ix": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "PDGF-AA, PDGF-BB and BDNF may distinguish unipolar from bipolar depression.",
   "Theme": [
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Sanders2016-uc": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Slow gait speed predicts chronic depressive symptoms in late life.",
   "Theme": [
    "Late-life depression"
@@ -1985,6 +2933,9 @@
  "Scheepens2020-uk": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Systematic review: no robust link between structural and functional brain abnormalities in depression.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -1993,6 +2944,9 @@
  "Schmaal2016-tg": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "ENIGMA-MDD: robustly smaller hippocampus in MDD, moderated by age of onset and recurrence.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2001,6 +2955,9 @@
  "Schmaal2017-wz": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "ENIGMA-MDD: widespread cortical thinning in adult MDD across 20 cohorts.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2009,6 +2966,9 @@
  "Schmaal2020-ow": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Overview of seven years of ENIGMA-MDD global neuroimaging findings.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2016,16 +2976,26 @@
  },
  "Schulz2020-xm": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Linear models vs deep learning on UK Biobank brain images.",
   "Theme": [
    "Methods & statistics",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Seeley2007-ru": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Defines the salience and executive-control networks.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2034,6 +3004,10 @@
  "Setiawan2015-er": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Landmark PET: TSPO (microglial activation) elevated across brain regions during major depressive episodes.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -2044,6 +3018,10 @@
  "Sewell2024-wq": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Physical activity may offset poor sleep's cognitive cost in older adults (glymphatic among mechanisms).",
   "Theme": [
    "Lifestyle & psychosocial",
@@ -2054,6 +3032,10 @@
  "Shields2020-hw": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Meta-analysis of RCTs: psychosocial interventions improve immune function and reduce inflammation.",
   "Theme": [
    "Treatment & interventions",
@@ -2063,6 +3045,7 @@
  "Shih2019-ln": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Duplicate of Shih2019-ul (same paper): consider merging in Paperpile.",
   "Theme": [
    "Late-life depression",
@@ -2073,6 +3056,10 @@
  "Shih2019-ul": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Inflammation partly explains physical activity's benefit on cognition and mortality, but not on depression.",
   "Theme": [
    "Late-life depression",
@@ -2083,6 +3070,10 @@
  "Shikimoto2021-mn": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Resilience linked to posterior cingulate and temporal pole thickness in older Japanese adults.",
   "Theme": [
    "Stress & resilience",
@@ -2093,6 +3084,10 @@
  "Shimoda2015-bs": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "VBM: different gray matter patterns in Alzheimer's vs late-life depression with hippocampal atrophy.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2102,16 +3097,28 @@
  },
  "Shou2017-yt": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "CBT increases amygdala-cognitive control network connectivity in MDD and PTSD.",
   "Theme": [
    "Treatment & interventions",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Siddarth2023-zt": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Cytokine changes accompany symptom improvement with Tai chi in geriatric depression.",
   "Theme": [
    "Late-life depression",
@@ -2121,16 +3128,28 @@
  },
  "Siegle2006-ri": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "fMRI emotion-regulation markers predict recovery with CBT.",
   "Theme": [
    "Treatment & interventions",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Smagula2017-op": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Pilot: immune markers relate to gray and white matter and executive function in late-life depression.",
   "Theme": [
    "Late-life depression",
@@ -2141,23 +3160,38 @@
  "Smith1991-zq": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Historical 'macrophage theory of depression', the origin of the inflammation hypothesis.",
   "Theme": [
    "Inflammation & depression"
   ]
  },
  "Sonsin-Diaz2020-ua": {
-  "Key paper": true,
-  "Priority": "High",
+  "Key paper": false,
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "ARIC: chronic inflammation over decades before old age predicts late-life depression.",
   "Theme": [
    "Late-life depression",
    "Inflammation & depression"
-  ]
+  ],
+  "previous": {
+   "Key paper": true,
+   "Priority": "High"
+  }
  },
  "Stahl2021-gh": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Poor sleep quality linked to rising IL-6 in older adults.",
   "Theme": [
    "Late-life depression",
@@ -2168,6 +3202,9 @@
  "Steiner2008-ux": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Postmortem: higher microglial density in depression and schizophrenia associated with suicide.",
   "Theme": [
    "Neuroinflammation & glia"
@@ -2176,6 +3213,7 @@
  "Steiner2008-ze": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Duplicate of Steiner2008-ux (same paper): consider merging in Paperpile.",
   "Theme": [
    "Neuroinflammation & glia"
@@ -2184,6 +3222,9 @@
  "Stephan2009-iy": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Bayesian model selection for group studies.",
   "Theme": [
    "Methods & statistics",
@@ -2193,6 +3234,10 @@
  "Strawbridge2019-fs": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Severe treatment-resistant depression shows dysregulated inflammatory activity.",
   "Theme": [
    "Inflammation & depression",
@@ -2200,17 +3245,29 @@
   ]
  },
  "Strawbridge2020-xx": {
-  "Key paper": false,
-  "Priority": "Medium",
+  "Key paper": true,
+  "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "High TNF-α and IL-6 predict poorer response to psychological therapy.",
   "Theme": [
    "Inflammation & depression",
    "Treatment & interventions"
-  ]
+  ],
+  "previous": {
+   "Key paper": false,
+   "Priority": "Medium"
+  }
  },
  "Sugimoto2018-ht": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "In drug-naive MDD, higher IL-1β correlates with lower FA in IFOF and corpus callosum genu.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2220,6 +3277,10 @@
  "Sumra2025-mn": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Free-water diffusion tracks neuroinflammation more than neurodegeneration; candidate imaging marker.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2229,6 +3290,10 @@
  "Sun2022-yv": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Immunoglobulin A levels associated with depression in older Chinese adults.",
   "Theme": [
    "Late-life depression",
@@ -2238,6 +3303,10 @@
  "Syed2018-zs": {
   "Key paper": false,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Never-treated MDD: inflammatory profile predicts antidepressant non-response; non-responders' cytokines keep rising.",
   "Theme": [
    "Inflammation & depression",
@@ -2247,6 +3316,10 @@
  "Taheri2026-nd": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Brain-wide map of AQP4 (glymphatic water channel) expression and its link to atrophy.",
   "Theme": [
    "Glymphatic system",
@@ -2256,6 +3329,9 @@
  "Takahashi2026-mv": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Multi-center diffusion study: gray and white matter microstructural disorganization in MDD.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2263,16 +3339,25 @@
  },
  "Teller2023-ek": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "DTI and correlated diffusion imaging for white matter changes in COVID-19.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Tiedt2016-cs": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Widowhood and support from adult children shape depressive symptoms in older Japanese men and women.",
   "Theme": [
    "Late-life depression",
@@ -2282,16 +3367,25 @@
  },
  "Tomasi2010-yl": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Functional connectivity density mapping.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Trivedi2006-uv": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "STAR*D level 1: citalopram response and remission with measurement-based care.",
   "Theme": [
    "Treatment & interventions"
@@ -2299,16 +3393,27 @@
  },
  "Tsuboi2018-jo": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Higher IL-17A in community women with more depressive symptoms.",
   "Theme": [
    "Inflammation & depression",
    "Sex & gender differences"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Tsuboi2024-nr": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "2 Immunology fundamentals",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "TNF-α and IL-17A linked to depressive symptoms, with sex-specific cross-sectional vs longitudinal patterns.",
   "Theme": [
    "Inflammation & depression",
@@ -2318,6 +3423,9 @@
  "UnknownUnknown-ah": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "DSM reference entry.",
   "Theme": [
    "Methods & statistics"
@@ -2326,12 +3434,16 @@
  "UnknownUnknown-jn": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Empty Paperpile entry (no title or abstract); consider deleting or fixing in Paperpile.",
   "Theme": []
  },
  "UnknownUnknown-jw": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Untitled item on neuroinflammation and EEG dynamics (no abstract in Paperpile).",
   "Theme": [
    "Neuroinflammation & glia"
@@ -2340,22 +3452,32 @@
  "UnknownUnknown-kw": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Empty Paperpile entry (no title or abstract); consider deleting or fixing in Paperpile.",
   "Theme": []
  },
  "Vafaei2016-kc": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Androgynous gender roles linked to less depression in older adults, independent of sex (IMIAS).",
   "Theme": [
    "Late-life depression",
    "Sex & gender differences",
    "Lifestyle & psychosocial"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Valkanova2013-ek": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Meta-analysis of longitudinal studies: CRP and IL-6 predict later depressive symptoms.",
   "Theme": [
    "Inflammation & depression"
@@ -2363,24 +3485,42 @@
  },
  "Van-Calster2019-ui": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Calibration of prediction models.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Varoquaux2017-uo": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Cross-validation pitfalls for brain decoders.",
   "Theme": [
    "Methods & statistics",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Veltman2018-pa": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "No inflammation or cortisol differences across depressive subtypes in older adults.",
   "Theme": [
    "Late-life depression",
@@ -2390,42 +3530,70 @@
  },
  "Veraart2016-xe": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "MP-PCA denoising for diffusion MRI.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Vlasova2018-xj": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "In geriatric depression, prefrontal white matter integrity correlates with resilience (grit).",
   "Theme": [
    "Neuroimaging & white matter",
    "Late-life depression",
    "Stress & resilience"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Wake2013-qo": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Review: microglia survey and shape neuronal circuits.",
   "Theme": [
    "Neuroinflammation & glia"
   ]
  },
  "Wang2014-sz": {
-  "Key paper": false,
-  "Priority": "Low",
+  "Key paper": true,
+  "Priority": "High",
+  "QE topic": [
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "Similarity network fusion for integrating multiple data types.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Key paper": false,
+   "Priority": "Low"
+  }
  },
  "Wang2019-bn": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Diffusion-based neuroinflammation imaging quantifies white matter cellularity in early Alzheimer's.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2436,6 +3604,9 @@
  "Wang2020-xg": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Subclinical vascular disease is linked to depressive symptoms, more strongly in women (SABRE).",
   "Theme": [
    "Blood-brain barrier & vascular",
@@ -2445,6 +3616,11 @@
  "Wang2024-ph": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Diffusion neuroinflammation imaging shows white matter inflammation before Alzheimer's symptoms.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2455,6 +3631,10 @@
  "Weinberger2015-uf": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "TNF blockade (infliximab) improves sleep in high-inflammation treatment-resistant depression.",
   "Theme": [
    "Inflammation & depression",
@@ -2463,26 +3643,43 @@
  },
  "Weisenbach2019-eo": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression"
+  ],
   "Takeaway": "Review linking late-life depression and Alzheimer's: shared mechanisms and resilience factors.",
   "Theme": [
    "Late-life depression",
    "Dementia & cognition",
    "Stress & resilience"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Werson2022-xa": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Meta-analysis: CBT works as well for older as for younger adults with depression.",
   "Theme": [
    "Treatment & interventions",
    "Late-life depression"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "Winter2022-hj": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Across imaging modalities, MDD vs control brain differences are very small at the individual level.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2491,6 +3688,9 @@
  "Wohleb2018-qc": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Stress-induced neuronal CSF1 drives microglial synapse remodeling and depressive-like behavior (mice).",
   "Theme": [
    "Neuroinflammation & glia"
@@ -2499,6 +3699,10 @@
  "Woollacott2020-uq": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Microglial patterns in frontotemporal lobar degeneration.",
   "Theme": [
    "Neuroinflammation & glia",
@@ -2508,23 +3712,36 @@
  "Wu2023-fa": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Diffusion MRI shows microstructural damage in key tracts in adult MDD.",
   "Theme": [
    "Neuroimaging & white matter"
   ]
  },
  "Yan2021-fa": {
-  "Key paper": true,
-  "Priority": "High",
+  "Key paper": false,
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Hypothesis paper: glymphatic dysfunction bridges sleep disturbance and mood disorders.",
   "Theme": [
    "Glymphatic system",
    "Lifestyle & psychosocial"
-  ]
+  ],
+  "previous": {
+   "Key paper": true,
+   "Priority": "High"
+  }
  },
  "Yeo2011-er": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Yeo 7/17-network cortical parcellation from intrinsic connectivity.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2534,6 +3751,9 @@
  "Zainal2021-vs": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Higher inflammation predicts MDD status change over nine years (MIDUS).",
   "Theme": [
    "Inflammation & depression"
@@ -2542,6 +3762,9 @@
  "Zalli2016-ci": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "3 Inflammation → brain & behaviour"
+  ],
   "Takeaway": "Low-grade inflammation predicts persistence and recurrence of depressive symptoms.",
   "Theme": [
    "Inflammation & depression"
@@ -2549,25 +3772,40 @@
  },
  "Zang2004-hq": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Regional homogeneity (ReHo) method for resting-state fMRI.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Zang2007-cb": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "ALFF method, shown in children with ADHD.",
   "Theme": [
    "Neuroimaging & white matter",
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Zeidman2019-fp": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Guide to group-level DCM with PEB.",
   "Theme": [
    "Methods & statistics",
@@ -2576,15 +3814,26 @@
  },
  "Zhang2005-tv": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "5 WGCNA & SNF"
+  ],
   "Takeaway": "Weighted gene co-expression network analysis framework.",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Zhang2025-dl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "Low-frequency rTMS improves glymphatic clearance and cognition in chronic insomnia.",
   "Theme": [
    "Glymphatic system",
@@ -2594,22 +3843,30 @@
  },
  "Zhang2025-fs": {
   "Key paper": false,
-  "Priority": "High",
+  "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review of neuroimaging methods for glymphatic fluid dynamics in psychiatric disorders.",
   "Theme": [
    "Glymphatic system",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "High"
+  }
  },
  "Zhou2021-gm": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Outside your main topic: tDCS reduces dual-task gait costs in older adults.",
   "Theme": []
  },
  "Zhou2024-fl": {
   "Key paper": false,
   "Priority": "Low",
+  "QE topic": [],
   "Takeaway": "Duplicate of Zhou2024-lq (same paper): consider merging in Paperpile.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2619,6 +3876,10 @@
  "Zhou2024-lq": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "1 Lifespan & vascular depression",
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "White matter hyperintensities raise depression (not anxiety) risk.",
   "Theme": [
    "Neuroimaging & white matter",
@@ -2628,6 +3889,9 @@
  "Zhuo2019-dc": {
   "Key paper": false,
   "Priority": "Medium",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "Review of MRI research in MDD: progress and limits.",
   "Theme": [
    "Neuroimaging & white matter"
@@ -2635,24 +3899,40 @@
  },
  "Zou2005-pc": {
   "Key paper": false,
-  "Priority": "Low",
+  "Priority": "High",
+  "QE topic": [
+   "6 Statistics & prediction & harmonisation"
+  ],
   "Takeaway": "Elastic net regularization (statistics reference).",
   "Theme": [
    "Methods & statistics"
-  ]
+  ],
+  "previous": {
+   "Priority": "Low"
+  }
  },
  "Zwiky2025-oh": {
   "Key paper": false,
-  "Priority": "Medium",
+  "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging",
+   "7 Trial design & biomarkers"
+  ],
   "Takeaway": "CBT increases limbic gray matter (amygdala) in MDD.",
   "Theme": [
    "Treatment & interventions",
    "Neuroimaging & white matter"
-  ]
+  ],
+  "previous": {
+   "Priority": "Medium"
+  }
  },
  "van-Velzen2020-dt": {
   "Key paper": true,
   "Priority": "High",
+  "QE topic": [
+   "4 Diffusion MRI & neuroinflammation imaging"
+  ],
   "Takeaway": "ENIGMA-MDD DTI: subtle but widespread lower FA in adult MDD across 20 cohorts.",
   "Theme": [
    "Neuroimaging & white matter"

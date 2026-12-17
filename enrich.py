@@ -1,13 +1,16 @@
 """Write Claude's reading suggestions (suggestions.json) into the Notion database.
 
 Fills only EMPTY cells, so anything you have typed or changed in Notion is
-never overwritten. Safe to re-run: papers already filled in are skipped.
+never overwritten. When a suggestion is revised, "previous" in suggestions.json
+records the old value: a cell still holding that old value is updated; a cell
+you changed yourself is left alone. Safe to re-run.
 
   Status    -> "To read"   (only if empty)
   Priority  -> High / Medium / Low
   Theme     -> suggested themes
   Takeaway  -> one-line summary
-  Key paper -> ticked for suggested key papers (never unticked)
+  QE topic  -> which of the 7 QE study topics it serves
+  Key paper -> ticked for suggested key papers
 """
 
 import json
@@ -37,7 +40,7 @@ def main():
     notion = sync.Notion(token)
     schema = notion.request("GET", f"/databases/{db_id}")["properties"]
     needed = {"Status": "select", "Priority": "select", "Theme": "multi_select",
-              "Takeaway": "rich_text", "Key paper": "checkbox"}
+              "Takeaway": "rich_text", "Key paper": "checkbox", "QE topic": "multi_select"}
     missing = [n for n, kind in needed.items() if schema.get(n, {}).get("type") != kind]
     if missing:
         sys.exit("These Notion columns are missing or have the wrong type: " + ", ".join(missing))
@@ -54,14 +57,24 @@ def main():
         props, have = {}, page["properties"]
         if is_empty(have.get("Status")):
             props["Status"] = {"select": {"name": "To read"}}
-        if is_empty(have.get("Priority")) and s.get("Priority"):
+        prev = s.get("previous", {})
+        current_priority = sync.plain(have["Priority"]) if have.get("Priority") else None
+        if s.get("Priority") and current_priority != s["Priority"] and (
+                current_priority is None or current_priority == prev.get("Priority")):
             props["Priority"] = {"select": {"name": s["Priority"]}}
         if is_empty(have.get("Theme")) and s.get("Theme"):
             props["Theme"] = {"multi_select": [{"name": t} for t in s["Theme"]]}
         if is_empty(have.get("Takeaway")) and s.get("Takeaway"):
             props["Takeaway"] = {"rich_text": sync.rich(s["Takeaway"])}
-        if s.get("Key paper") and is_empty(have.get("Key paper")):
-            props["Key paper"] = {"checkbox": True}
+        current_key = bool(sync.plain(have["Key paper"])) if have.get("Key paper") else False
+        want_key = bool(s.get("Key paper"))
+        first_fill = is_empty(have.get("Takeaway"))
+        if want_key != current_key and (
+                (first_fill and want_key)
+                or ("Key paper" in prev and current_key == prev["Key paper"])):
+            props["Key paper"] = {"checkbox": want_key}
+        if is_empty(have.get("QE topic")) and s.get("QE topic"):
+            props["QE topic"] = {"multi_select": [{"name": t} for t in s["QE topic"]]}
         if not props:
             skipped += 1
             continue
